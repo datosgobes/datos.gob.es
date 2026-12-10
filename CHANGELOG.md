@@ -7,6 +7,62 @@ Este repositorio actúa como **repositorio base** (documentación, gobernanza, e
 
 ## 
 
+## [2.3.0] - 2026-10
+### Added Ckan
+- Ordenación de facetas.
+- Nuevas facetas.
+- Descarga de datasets de una búsqueda con metadato de etiquetas.
+- Iniciativas destacadas.
+- Iconos.
+- Datos abiertos y protegidos.
+- Descarga visitas GA sobre nuevos contenidos.
+- Proceso exportación de catálogo interno y EDP.
+
+### Added Drupal
+- Redirecciones a nuevos contenidos.
+- Tipo de contenido Vídeos.
+- Tipo de contenido Materiales formativos.
+- Tipo de contenido Guías-Informes.
+- Tipo de contenido Ejercicios de datos.
+- Tipo de contenido Infografías.
+- Migraciones de cotenidos partiendo de un fichero base.
+- Campo sector y migración.
+- Lógica de diseño de botón sobre entrevistas.
+- Meta description para formularios de creación.
+- Lógica de botón replace en ficheros adjuntos.
+- Gestión errores sobre creación organismos.
+- Iniciativas destacadas.
+
+### Changed CKAN
+- Menús de navegación principal.
+- Menús de navegación privada.
+- Traducción de literales.
+- Literales del portal.
+- Informe de errores de las tareas de federación.
+- Enlace logo IQNet.
+- Estilos en diferentes secciones y vistas del portal.
+- Plantillas de envío de correo.
+- Adaptación de facetas.
+- Vista detalle del dataset/dataservice.
+- Descargas sobre búsquedas en catálogo sobre organismos extintos.
+- Exportación TTL.
+- Formulario de edición de fuentes de federación.
+- Traducción de nombres de geonames.
+- Vista enlaces rotos.
+- Proceso de federación.
+- Plantillas SHACL.
+- Exportación ficheros PBI sobre nuevos contenidos.
+				
+### Changed Drupal
+- Lógica 'Todos los recursos' sobre bloques actualidad.
+- Menús de navegación principal.
+- Menús de navegación privada.
+- Traducción de literales.
+- Literales sobre contenidos.
+- Fecha de publicación de contenidos.
+- Estilos en diferentes secciones y vistas del portal.
+- Eventos de analítica.
+
 ## [2.2.1] - 2026-08
 ### Added Ckan
 - Humanización de los errores/advertencias de federación usando SHACL DCAT-AP-ES. 
